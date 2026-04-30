@@ -1,0 +1,15 @@
+data:
+  symbol: "NIFTY"
+  timeframe: "1D"
+  window_size: 20
+
+features:
+  use_statistical: true
+  use_technical: true
+  use_ml: true
+
+ml:
+  # pca_components: 5
+  # n_clusters: 4
+  pca_components: 10
+  n_clusters: 7
